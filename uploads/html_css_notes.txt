@@ -1,0 +1,12 @@
+HTML and CSS Study Notes
+
+HTML is used to create the structure of web pages.
+
+CSS is used to design and style web pages.
+
+Important topics:
+1. HTML Elements
+2. HTML Forms
+3. CSS Selectors
+4. CSS Properties
+5. Responsive Web Design
